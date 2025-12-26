@@ -1,0 +1,45 @@
+body, html {
+  height: 100%;
+  width: 100%;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+::selection {
+  color: #485C11;
+  background-color: #DFECC6;
+}
+
+/* SemiBold Font */
+@font-face {
+  font-family: "font1";
+  src: url("/font/DM_Sans,Inter,Roboto,TikTok_Sans/static/DMSans_18pt-SemiBold.ttf") format("truetype");
+  /* font-weight: 600; optional */
+  font-style: normal; /* optional */
+}
+
+/* BoldItalic Font */
+@font-face {
+  font-family: "font2";
+  src: url("/font/DM_Sans,Inter,Roboto,TikTok_Sans/static/DMSans_18pt-Light.ttf") format("truetype");
+  font-weight: 300; /* light */
+}
+
+
+@font-face {
+  font-family: "font3";
+  src: url("/font/Crimson_Text,DM_Sans,Inter,Roboto,TikTok_Sans/Crimson_Text/CrimsonText-Regular.ttf") format("truetype");
+}
+/* JHCAudemars-Medium.otf */
+@font-face {
+  font-family: "font4";
+  src: url("../../my-app/public/font/JHC_audemars/JHCAudemars-Medium.otf") format("truetype");
+}

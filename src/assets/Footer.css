@@ -1,0 +1,81 @@
+.footerBigText{
+
+}
+.footerBigText:hover{
+    color: black;
+}
+.responsive-text{
+    font-size:125px;
+    font-family: font4;
+    transform: scaleY(2.5);
+    letter-spacing: -5px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+@media (min-width: 1700px) {
+  .responsive-text {
+    font-size: 125px;
+    margin:150px 0 150px 0;
+  }
+}
+@media (max-width: 1700px) {
+  .responsive-text {
+    margin:110px 0 110px 0;
+    font-size: 110px;
+  }
+}
+@media (max-width: 1600px) {
+  .responsive-text {
+    font-size: 100px;
+    margin:20px 0 50px 0;
+  }
+}
+@media (max-width: 1500px) {
+  .responsive-text {
+    font-size: 90px ;
+  }
+}
+@media (max-width: 1400px) {
+  .responsive-text {
+    font-size: 80px ;
+  }
+}
+@media (max-width: 1200px) {
+  .responsive-text {
+    font-size: 85px;
+    line-height: 80px;
+    margin:110px 0 110px 0;
+  }
+}
+@media (max-width: 1000px) {
+  .responsive-text {
+    font-size: 80px ;
+    line-height: 80px;
+    margin:110px 0 110px 0;
+  }
+}
+@media (max-width: 800px) {
+  .responsive-text {
+    font-size: 80px ;
+  }
+}
+@media (max-width: 600px) {
+  .responsive-text {
+    font-size: 70px ;
+  }
+}
+@media (max-width: 500px) {
+  .responsive-text {
+    font-size: 60px ;
+    line-height: 70px;
+  }
+}
+@media (max-width: 450px) {
+  .responsive-text {
+    font-size: 60px ;
+    line-height: 60px;
+    margin:120px 0 120px 0;
+  }
+}
